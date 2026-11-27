@@ -1,0 +1,71 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>
+			introduction to string methods
+		</title>
+	</head>
+	<style>
+		.ab {
+			margin-left:20%;
+		}
+		.btn {
+			width:5%;
+			margin-left:20%;
+			margin-top:5%;
+		}
+		.div {
+			margin-left:20%;
+			margin-top:5%;
+		}
+	</style>
+	<body>
+		<input type= "text" placeholder="Text" id="ab" class="ab">
+			<br>
+			<div id="red" class="div">
+			
+			</div>
+		<button onclick="vt()"class="btn">
+			Click
+		</button>
+		
+	</body>
+	
+	<script>
+		function vt() {
+			var x = document.getElementById('ab').value;
+			var y = "";	
+			
+
+			
+				for(var d = 0; d < x.length; d++){
+				
+					if (x[d] == x[d].toUpperCase())
+					y += x[d].toLowerCase();  
+				
+				
+				else {
+						y += x[d].toUpperCase();
+					}
+				}	
+					document.getElementById('red').innerHTML = y;
+				
+			}	
+				
+	</script>
+</html>
+
+	<!-- var str = "SOHEL"; -->
+			<!-- console.log(str[0]); -->
+			<!-- console.log(str[1]); -->
+			<!-- console.log(str[2]); -->
+			<!-- console.log(str[3]); -->
+			<!-- console.log(str[4]); -->
+			<!-- console.log(str.length); -->
+			
+			<!-- for(var d = 0; d < str.length; d++){ -->
+				<!-- console.log(str[d]) -->
+			<!-- } -->
+			
+			<!-- console.log(str.toUpperCase()); -->
+			<!-- console.log(str.toLowerCase()); -->
